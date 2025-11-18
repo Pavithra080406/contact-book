@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Contact Book</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Simple Contact Book</h1>
+    <p class="muted">Add, view, search, and delete your contacts easily.</p>
+
+    <!-- Add Contact Form -->
+    <section class="card">
+      <h2>Add New Contact</h2>
+      <form id="contactForm" class="form">
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter name" required>
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone" placeholder="Enter phone number" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter email" required>
+
+        <button type="submit" class="btn primary">Add Contact</button>
+      </form>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="card">
+      <h2>Search Contacts</h2>
+      <input type="text" id="searchInput" placeholder="Search by name..." class="search-box">
+    </section>
+
+    <!-- Contact List -->
+    <section class="card">
+      <h2>Contact List</h2>
+      <div id="contactList" class="list"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

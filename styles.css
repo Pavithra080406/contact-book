@@ -1,0 +1,117 @@
+/* Global */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: #f6f7fb;
+  color: #111;
+}
+.container {
+  max-width: 900px;
+  margin: 36px auto;
+  padding: 18px;
+}
+
+/* Headings */
+h1 { margin: 0 0 6px; font-size: 28px; }
+.muted { color: #666; margin-bottom: 14px; }
+
+/* Cards */
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(18,18,18,0.06);
+  margin-bottom: 16px;
+}
+
+/* Form */
+.form { display: grid; gap: 10px; }
+.form label { font-size: 14px; color: #333; }
+input[type="text"], input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e6e7f0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fbfbfe;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+.primary {
+  background: #4f46e5;
+  color: #fff;
+}
+.small {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* Search */
+.search-box {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e6e7f0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+}
+
+/* Contact list */
+.list { margin-top: 12px; display: grid; gap: 10px; }
+.contact {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  border: 1px solid #f0f4ff;
+}
+.contact .left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: #eef2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4338ca;
+  font-weight: 700;
+  font-size: 16px;
+}
+.info { min-width: 0; }
+.name { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.detail { font-size: 13px; color: #666; }
+
+/* Actions */
+.actions { display: flex; gap: 8px; align-items: center; }
+.btn-ghost {
+  background: transparent;
+  border: 1px solid #e6e7f0;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.btn-danger {
+  background: #ffecec;
+  border: 1px solid #ffd6d6;
+  color: #8b0b0b;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* Empty state */
+.empty { color: #777; font-style: italic; padding: 12px; }
